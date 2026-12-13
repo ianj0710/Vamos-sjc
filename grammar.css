@@ -1,0 +1,19 @@
+#grammarDialog {box-sizing:border-box;width:min(680px,94vw);max-height:88vh;overflow:auto;border-radius:18px;padding:clamp(16px,4vw,32px)}
+#grammarDialog::backdrop {background:rgba(25,35,40,.55)}
+.grammarClose {float:right;font-size:1.25rem}
+#grammarDialog fieldset {margin:1rem 0;padding:1rem;border:1px solid #b6c7bf;border-radius:12px}
+#grammarDialog legend {font-weight:700}
+.grammarTopics {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:.35rem}
+#grammarDialog .grammarTopics label {display:flex;align-items:center;gap:.5rem;padding:.35rem;cursor:pointer}
+#grammarDialog input[type=checkbox] {width:1.15rem;height:1.15rem;flex:none}
+.grammarAnswers {display:flex;gap:.6rem;flex-wrap:wrap}
+.grammarBody h3 {font-size:1.25rem}
+#grammarDialog .right,#grammarDialog .wrong {padding:12px;border-radius:10px;opacity:1;border:2px solid;overflow-wrap:anywhere}
+#grammarDialog .right {background:#d8f7df;color:#11532f;border-color:#288047}
+#grammarDialog .wrong {background:#ffe1df;color:#8a1524;border-color:#c43540}
+#grammarDialog .review {list-style:none;padding:0;display:grid;gap:10px}
+#grammarDialog .letters {display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}
+#grammarDialog .letters button {padding:8px 12px}
+#grammarDialog input[type=checkbox]{width:auto;vertical-align:middle}
+#grammarDialog .grammarAnswers form {display:block;width:100%}
+#grammarDialog .grammarAnswers input {display:block;width:100%;box-sizing:border-box}
