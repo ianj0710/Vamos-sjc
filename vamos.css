@@ -1,0 +1,96 @@
+/* ¡Vamos! shared colour, type and surfaces */
+:root {
+  --ink:#193d36; --muted:#50655c; --line:#d9dfcf;
+  --mint:#a6e4c7; --coral:#ff947f; --yellow:#ffda78; --cream:#fff9eb;
+  --paper:#fffefa; --deep:#184c40; --round:22px;
+  background:var(--cream); font-family:"DM Sans",system-ui,sans-serif;
+}
+body {min-height:100vh}
+header {height:auto;min-height:74px;background:var(--paper);padding-block:12px;gap:clamp(18px,5vw,76px)}
+.brand {gap:10px}
+.brand b {font:900 italic 2.25rem/1 system-ui,sans-serif;letter-spacing:-.085em;color:var(--deep);position:relative;isolation:isolate}
+.brand b::after {content:"";position:absolute;bottom:0;left:7%;right:-3%;height:.2em;z-index:-1;border-radius:80%;background:var(--coral);transform:rotate(-4deg)}
+.brand span {font-size:.85rem;letter-spacing:0;padding-left:10px}
+nav {gap:4px}
+nav a {height:auto;padding:9px 15px;border-radius:99px;font-weight:600}
+nav .active {box-shadow:none;background:#d9f2e4}
+button,select,input,textarea {border-radius:12px}
+button,select {min-height:42px}
+header>button,.dark,.heroActions button {border-radius:99px}
+.dark,.heroActions button {background:var(--deep);color:white}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible {outline:3px solid #1563a0;outline-offset:3px}
+main {padding-top:32px}
+.topline {margin-bottom:20px}
+.topline span,h1,h2,#classes h1 {font-family:"DM Sans",system-ui,sans-serif;font-weight:800;letter-spacing:-.055em}
+.topline span,#classes h1,#sets h1,#admin h1 {font-size:clamp(2rem,4.3vw,3.3rem);line-height:1.08}
+h2 {font-size:clamp(1.35rem,2.2vw,1.75rem)}
+.studio-grid {display:grid;grid-template-columns:minmax(0,1.9fr) minmax(265px,1fr);gap:16px}
+.hero,.course-picker {margin:0;border-radius:var(--round)}
+.hero {background:var(--mint);min-height:290px;align-items:flex-start}
+.heroCopy {padding:clamp(22px,3vw,42px);width:68%;position:relative}
+.hero h1 {font-family:inherit;font-weight:850;font-size:clamp(2.9rem,5.8vw,5rem);letter-spacing:-.075em}
+.heroCopy>span {background:var(--cream);border:0;color:var(--deep);font-size:.74rem;letter-spacing:.09em}
+.hero canvas {width:46%;height:auto;max-height:85%;object-fit:contain;object-position:bottom right}
+.heroActions {flex-wrap:wrap}
+.heroActions button {padding-inline:20px}
+.course-picker {background:#fff1c8;padding:22px;border-color:#ebd7a1}
+.course-picker>div {display:grid;grid-template-columns:minmax(0,1fr)}
+.course-picker select,.course-picker label {width:100%;min-width:0}
+.course-picker label {font-weight:650;color:var(--ink)}
+.course-picker button {justify-self:start}
+.course-picker small {color:#5c553c;line-height:1.4}
+.sectionhead {margin:32px 0 15px}
+.mode {border-radius:18px;border:1px solid var(--line);background:var(--paper);box-shadow:0 3px 0 #293b2510;transition:transform .15s,box-shadow .15s}
+@media(hover:hover){.mode:hover {transform:translateY(-3px);box-shadow:0 7px 0 #293b2510;filter:none}}
+.mode .art {height:104px;color:var(--ink);background-color:var(--tile);background-image:radial-gradient(#193d3629 1px,transparent 1.5px);background-size:11px 11px}
+.mode[data-mode=cards] {--tile:#afe9cf}
+.mode[data-mode=match] {--tile:var(--yellow)}
+.mode[data-mode=space] {--tile:#204f46}
+.mode[data-mode=spell] {--tile:var(--coral)}
+.mode .art i {font:800 2.4rem/1.2 system-ui,sans-serif;border-radius:10px;background:var(--cream);color:var(--ink);padding:2px 12px;box-shadow:4px 4px 0 var(--ink)}
+.mode[data-mode=space] .art {background-image:radial-gradient(#fff8 1px,transparent 1.5px);background-size:20px 21px}
+.mode[data-mode=space] i {background:transparent;box-shadow:none;color:var(--yellow);font-size:3.4rem}
+.mode strong {font-size:1.1rem;letter-spacing:-.025em}
+#vocab,#setlist {border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.row,.setrow {background:var(--paper);overflow-wrap:anywhere}
+.row:nth-child(even) {background:#f3f7ec}
+.row:last-child,.setrow:last-child {border-bottom:0}
+#classroom,#adminPanel {max-width:1000px}
+#classroom form,.pupil,.curriculum,.course-import,#adminPanel li,dialog,.vg-shell {background:var(--paper);border-radius:var(--round);border:1px solid var(--line)}
+#classroom #courseForm {background:#def4e7}
+#speakingPanel {background:#fff0d9}
+#speakingPanel details {background:var(--paper)}
+.pupil {border-left:5px solid var(--mint)}
+.pupil th,.pupil td {padding-block:9px}
+.goal progress {accent-color:var(--deep)}
+.code {background:var(--yellow)}
+.vg-shell {--green:var(--deep);--border:var(--line);--ink:#193d36;box-shadow:0 5px 0 #193d360c}
+.vg-flip {background:var(--mint);border-radius:20px;border-color:#87bda4}
+.vg-head {border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:16px}
+.vg-tiles button[data-lang=en] {background:#fff1c8}
+.vg-review {background:#ffdfd2}
+@media(max-width:800px){
+  .studio-grid {grid-template-columns:1fr}
+  .course-picker>div {display:flex}
+  .course-picker label {flex:1 1 160px;width:auto}
+  .hero {min-height:240px}
+  .hero canvas {width:43%}
+}
+@media(max-width:620px){
+  main {padding:22px 14px 45px}
+  header {gap:10px;padding:12px 14px;flex-wrap:wrap}
+  nav {width:100%;order:3;gap:3px;flex-wrap:wrap}
+  nav a {padding:8px 12px}
+  .brand b {font-size:1.95rem}
+  .topline span {font-size:2rem}
+  .heroCopy {width:100%;padding:23px 22px 85px}
+  .hero canvas {width:40%;max-height:95px}
+  .course-picker {padding:16px}
+  .sectionhead {margin-top:24px}
+  .mode .art {height:82px}
+  .mode small {line-height:1.35}
+  #classroom select,.curriculum label,#courseForm label {max-width:100%;min-width:0}
+  .setrow {flex-wrap:wrap}
+  .pair {grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}
+}
+@media(prefers-reduced-motion:reduce){.mode {transition:none}}

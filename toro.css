@@ -1,0 +1,34 @@
+.hero{background:#fbf0d8}.hero .heroCopy{background:linear-gradient(90deg,#fff5df 68%,transparent);width:58%;padding-right:9%}
+.hero .toro-panorama{position:absolute;right:0;top:0;width:60%;height:100%;object-fit:cover;object-position:65% 60%}
+#startTour{background:#963b31;color:white;border-color:#84332b;font-weight:700}
+.mode[data-mode=toro] .art{background:#ffdf9d url('toro-panorama.webp') center 62%/cover}
+.mode[data-mode=toro] i{visibility:hidden}
+#modes{grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr))}
+
+@media(max-width:620px){.hero{flex-direction:column}.hero .toro-panorama{position:static;width:100%;height:155px;order:1}.hero .heroCopy{width:100%;padding:18px;background:#fff5df}}
+.runner{max-width:650px;margin:auto;background:#fff8ec;border:1px solid #dbcab2;border-radius:18px;overflow:hidden;color:#234235}
+.runner-title,.runner-hud,.runner-controls{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:8px 15px;flex-wrap:wrap}.runner-title h2{margin:0;font: bold 1.7rem Georgia,serif}
+.runner-hud{background:#184937;color:white;font-size:.88rem}.runner-hud span{margin-left:auto;font-variant-numeric:tabular-nums}
+.runner-field{position:relative;background:#ebb995}.runner canvas{display:block;margin:auto;width:100%;height:min(58dvh,580px);object-fit:contain;touch-action:none;background:#e7bf9e}
+.runner-overlay{position:absolute;inset:0;display:grid;place-items:center;background:#193c364f;padding:10px}.runner-overlay[hidden]{display:none}
+.runner-panel{width:min(100%,390px);max-height:100%;overflow:auto;background:#fff9e9;border:2px solid #bd9458;padding:18px;border-radius:16px;text-align:center;box-shadow:0 5px 24px #372c2450;overflow-wrap:anywhere}
+.runner-panel h3{margin:0;font-size:1.45rem}.runner-panel li{text-align:left}.runner-panel p{margin:10px 0}.runner-panel [role=status]:empty{display:none}
+.runner-answers{display:grid;gap:5px}.runner-answers button{background:#f8e2a6;color:#463618}.runner-controls button{flex:1;background:#d5ebcf;color:#194e38;font-weight:700;touch-action:manipulation}.runner button:focus-visible{outline:3px solid #3b65a9;outline-offset:1px}
+
+.checkpoint-track{display:flex;gap:10px;align-items:center;padding:7px 15px;font-size:.82rem;background:#f9edcc;color:#3a4733}
+.checkpoint-track span:first-child{font-weight:700}.checkpoint-track progress{margin-left:auto;width:min(25%,130px);accent-color:#357657}
+.runner-hud [data-oranges]{margin-left:auto;background:#ffdc9d;color:#533516;padding:3px 10px;border-radius:99px}.runner-hud [data-distance]{margin-left:0}
+.mode[data-mode=toro] .art{background-image:url('tour-art/street-cover.webp');background-position:center 57%}
+.tourGate {position:absolute;inset:0;margin:auto;width:min(100%,56.13dvh,561px);pointer-events:none;text-align:center;container-type:inline-size}
+.tourGate [role=status] {margin:2% auto;width:94%;background:#173e34;color:white;padding:8px;border-radius:12px;overflow-wrap:anywhere}
+.tourGate strong {display:block;font-size:clamp(15px,4cqw,24px)}
+.tourGate .routeOptions {position:absolute;left:2%;width:96%;top:calc(27% + var(--travel,0%));display:grid;grid-template-columns:repeat(3,1fr);gap:1%;align-items:end;transform:translateY(-40%)}
+.tourGate button {background:#fff8e7;color:#233b32;font-size:clamp(12px,3.1cqw,18px);padding:6px 2px;white-space:normal;overflow-wrap:anywhere;min-width:0;border:3px solid #543a28;border-radius:9px;pointer-events:auto;box-shadow:0 6px #543a28;line-height:1.18}
+.tourGate button.selected {background:#ffdc72;outline:3px solid white}
+.tourGate button.good {background:#b0f1ba;opacity:1}
+.tourGate button.bad {background:#ffb1af;opacity:1}
+
+.tourGate {height:min(100%,103.33cqw);max-height:100%}
+.runner-field {container-type:inline-size}
+.tourGate button {border-bottom-width:5px}
+.tourGate[hidden] {display:none}
